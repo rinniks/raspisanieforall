@@ -1,0 +1,907 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0f172a">
+  <title>Расписание групп ИБИО</title>
+  <link id="appIcon" rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzBmMTcyYSIvPgogIDxyZWN0IHg9IjM2IiB5PSIzNiIgd2lkdGg9IjQ0MCIgaGVpZ2h0PSI0NDAiIHJ4PSI4NCIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjE0Ii8+CiAgPHJlY3QgeD0iMzYiIHk9IjM2IiB3aWR0aD0iNDQwIiBoZWlnaHQ9IjExOCIgcng9IjY0IiBmaWxsPSIjMTcyNTU0Ii8+CiAgPHRleHQgeD0iMjU2IiB5PSIxMTQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMzOGJkZjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPtCi0JPQny0yNi0zPC90ZXh0PgogIDx0ZXh0IHg9IjI1NiIgeT0iMzE4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiIGZvbnQtc2l6ZT0iMTQ2IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjZjFmNWY5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yNjwvdGV4dD4KICA8cmVjdCB4PSIxMjgiIHk9IjM3OCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyMiIgcng9IjExIiBmaWxsPSIjMzRkMzk5Ii8+Cjwvc3ZnPg==">
+  <link id="appleTouchIcon" rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzBmMTcyYSIvPgogIDxyZWN0IHg9IjM2IiB5PSIzNiIgd2lkdGg9IjQ0MCIgaGVpZ2h0PSI0NDAiIHJ4PSI4NCIgZmlsbD0iIzFlMjkzYiIgc3Ryb2tlPSIjMzhiZGY4IiBzdHJva2Utd2lkdGg9IjE0Ii8+CiAgPHJlY3QgeD0iMzYiIHk9IjM2IiB3aWR0aD0iNDQwIiBoZWlnaHQ9IjExOCIgcng9IjY0IiBmaWxsPSIjMTcyNTU0Ii8+CiAgPHRleHQgeD0iMjU2IiB5PSIxMTQiIGZvbnQtZmFtaWx5PSJzeXN0ZW0tdWksIC1hcHBsZS1zeXN0ZW0sIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iNjAiIGZvbnQtd2VpZ2h0PSI4MDAiIGZpbGw9IiMzOGJkZjgiIHRleHQtYW5jaG9yPSJtaWRkbGUiPtCi0JPQny0yNi0zPC90ZXh0PgogIDx0ZXh0IHg9IjI1NiIgeT0iMzE4IiBmb250LWZhbWlseT0ic3lzdGVtLXVpLCAtYXBwbGUtc3lzdGVtLCBzYW5zLXNlcmlmIiIGZvbnQtc2l6ZT0iMTQ2IiBmb250LXdlaWdodD0iODAwIiBmaWxsPSIjZjFmNWY5IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIj4yNjwvdGV4dD4KICA8cmVjdCB4PSIxMjgiIHk9IjM3OCIgd2lkdGg9IjI1NiIgaGVpZ2h0PSIyMiIgcng9IjExIiBmaWxsPSIjMzRkMzk5Ii8+Cjwvc3ZnPg==">
+  <link id="manifestLink" rel="manifest" href="">
+  <style>
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface-2: #172554;
+      --surface-hover: #26354d;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-bg: rgba(56, 189, 248, 0.14);
+      --live: #34d399;
+      --live-bg: rgba(52, 211, 153, 0.14);
+      --warn: #fbbf24;
+      --border: rgba(148, 163, 184, 0.2);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.45;
+      -webkit-font-smoothing: antialiased;
+    }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 16px 14px 48px;
+    }
+    .hero {
+      background: linear-gradient(160deg, var(--surface-2) 0%, var(--surface) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      border-radius: 22px;
+      padding: 18px;
+      margin-bottom: 14px;
+    }
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-icon {
+      width: 48px;
+      height: 48px;
+      border-radius: 12px;
+      flex-shrink: 0;
+      display: block;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .week-line {
+      font-size: 13px;
+      color: var(--accent);
+      margin-top: 2px;
+      font-weight: 600;
+    }
+    .clock-box {
+      text-align: right;
+      font-variant-numeric: tabular-nums;
+    }
+    .clock-now {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--text);
+    }
+    .profile-chip {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .status-banner {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 14px;
+      background: rgba(15, 23, 42, 0.6);
+      border: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .status-banner.live {
+      border-color: rgba(52, 211, 153, 0.5);
+      background: rgba(16, 185, 129, 0.08);
+    }
+    .status-label {
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      font-weight: 700;
+    }
+    .status-banner.live .status-label { color: var(--live); }
+    .status-main {
+      font-size: 14px;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .countdown {
+      font-size: 22px;
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+    .status-banner.live .countdown { color: var(--live); }
+    .row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .scroll-row {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+      scrollbar-width: thin;
+    }
+    button, input, select {
+      font: inherit;
+      color: var(--text);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 13px;
+    }
+    button {
+      cursor: pointer;
+      white-space: nowrap;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+    button:hover {
+      background: var(--surface-hover);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+    button.active {
+      background: var(--accent-bg);
+      color: var(--accent);
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+    button.primary {
+      background: var(--accent);
+      color: #082f49;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+    button.primary:hover {
+      background: #7dd3fc;
+      border-color: #7dd3fc;
+    }
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .tabs button {
+      text-align: center;
+      padding: 10px 8px;
+    }
+    .segmented {
+      display: inline-flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+      margin-bottom: 10px;
+    }
+    .lesson-card.now {
+      border-color: var(--live);
+      background: linear-gradient(0deg, rgba(52, 211, 153, 0.06), rgba(52, 211, 153, 0.06)), var(--surface);
+    }
+    .lesson-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+    .lesson-time {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--accent);
+      font-variant-numeric: tabular-nums;
+    }
+    .badges {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--accent-bg);
+      color: var(--accent);
+      font-weight: 600;
+    }
+    .badge.live {
+      background: var(--live-bg);
+      color: var(--live);
+    }
+    .badge.warn {
+      background: rgba(251, 191, 36, 0.14);
+      color: var(--warn);
+    }
+    .day-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 16px;
+      margin: 16px 0 8px;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .picker-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      max-height: 240px;
+      overflow-y: auto;
+      margin-top: 10px;
+    }
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    label {
+      font-size: 13px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    input[type="text"], select, input[type="search"] {
+      width: 100%;
+      background: var(--bg);
+    }
+    .check-line {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--text);
+      font-size: 14px;
+      margin-bottom: 14px;
+      cursor: pointer;
+    }
+    .check-line input {
+      width: 17px;
+      height: 17px;
+      margin: 0;
+      accent-color: var(--accent);
+    }
+    .teacher-item { cursor: pointer; }
+    .teacher-item:hover { border-color: rgba(56, 189, 248, 0.5); }
+    .teacher-details {
+      margin-top: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+    }
+    .teacher-row {
+      padding: 4px 0;
+      color: var(--text);
+    }
+    .notice {
+      font-size: 13px;
+      color: var(--live);
+      font-weight: 600;
+    }
+    .empty-state {
+      border-color: rgba(251, 191, 36, 0.35);
+    }
+    code {
+      background: rgba(15, 23, 42, 0.7);
+      padding: 1px 6px;
+      border-radius: 6px;
+      color: var(--accent);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="hero">
+      <div class="hero-top">
+        <div class="brand">
+          <img id="brandIcon" class="brand-icon" alt="Иконка группы" src="">
+          <div>
+            <h1 id="groupTitle">Группа ТГП-26-3</h1>
+            <div class="week-line" id="weekStatus">Определение недели…</div>
+          </div>
+        </div>
+        <div class="clock-box">
+          <div class="clock-now" id="liveClock">--:--:--</div>
+          <div class="profile-chip" id="profileChip">Профиль не задан</div>
+        </div>
+      </div>
+
+      <div class="status-banner" id="statusBanner">
+        <div>
+          <div class="status-label" id="statusLabel">Статус</div>
+          <div class="status-main" id="statusText">Загрузка расписания…</div>
+        </div>
+        <div class="countdown" id="statusTimer">--:--:--</div>
+      </div>
+    </header>
+
+    <div class="scroll-row" id="pinnedTabs"></div>
+
+    <section class="card" id="groupPicker" style="display:none;">
+      <input type="search" id="groupSearch" placeholder="Поиск по всем группам (например, ТГП-26-3, ГП-26-1, НТ-26-2)">
+      <div class="picker-grid" id="groupResults"></div>
+    </section>
+
+    <nav class="tabs" id="mainTabs">
+      <button data-section="schedule">Расписание</button>
+      <button data-section="teachers">Преподаватели</button>
+      <button data-section="profile">Профиль</button>
+    </nav>
+
+    <div class="row" id="scheduleControls">
+      <div class="segmented" id="weekButtons">
+        <button data-week="I">I нечётная</button>
+        <button data-week="II">II чётная</button>
+        <button data-week="auto">Авто</button>
+      </div>
+    </div>
+
+    <div class="scroll-row" id="dayButtons"></div>
+
+    <main id="content"></main>
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    const RAW_DATA = window.SCHEDULE_DATA || { groups: {}, teachers: {} };
+    const GROUPS = RAW_DATA.groups || {};
+    const TEACHERS = RAW_DATA.teachers || {};
+    const GROUP_NAMES = Object.keys(GROUPS).sort((a, b) => a.localeCompare(b, 'ru', { numeric: true }));
+
+    const DAYS = [
+      { id: 'all', short: 'Вся неделя', full: 'Вся неделя' },
+      { id: '1', short: 'Пн', full: 'Понедельник' },
+      { id: '2', short: 'Вт', full: 'Вторник' },
+      { id: '3', short: 'Ср', full: 'Среда' },
+      { id: '4', short: 'Чт', full: 'Четверг' },
+      { id: '5', short: 'Пт', full: 'Пятница' },
+      { id: '6', short: 'Сб', full: 'Суббота' }
+    ];
+    const DAY_NAME = {
+      '1': 'Понедельник',
+      '2': 'Вторник',
+      '3': 'Среда',
+      '4': 'Четверг',
+      '5': 'Пятница',
+      '6': 'Суббота'
+    };
+
+    const STORAGE_KEY = 'spmi_multi_schedule_profile_v1';
+    const DEFAULT_GROUP = GROUPS['ТГП-26-3'] ? 'ТГП-26-3' : (GROUP_NAMES[0] || 'ТГП-26-3');
+
+    const baseState = {
+      profileName: '',
+      defaultGroup: DEFAULT_GROUP,
+      activeGroup: DEFAULT_GROUP,
+      pinnedGroups: GROUP_NAMES.length
+        ? Array.from(new Set([DEFAULT_GROUP, ...GROUP_NAMES.slice(0, 3)])).slice(0, 4)
+        : [DEFAULT_GROUP],
+      activeSection: 'schedule',
+      weekMode: 'auto',
+      activeDay: 'all',
+      openDefaultOnStart: false
+    };
+
+    function loadState() {
+      try {
+        const parsed = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        const st = { ...baseState, ...parsed };
+        if (GROUP_NAMES.length) {
+          if (!GROUPS[st.defaultGroup]) st.defaultGroup = DEFAULT_GROUP;
+          if (!GROUPS[st.activeGroup]) st.activeGroup = st.defaultGroup;
+          st.pinnedGroups = Array.isArray(st.pinnedGroups)
+            ? st.pinnedGroups.filter(g => GROUPS[g])
+            : [];
+          if (!st.pinnedGroups.length) st.pinnedGroups = [st.defaultGroup];
+        }
+        if (!['schedule', 'teachers', 'profile'].includes(st.activeSection)) {
+          st.activeSection = 'schedule';
+        }
+        if (!['I', 'II', 'auto'].includes(st.weekMode)) {
+          st.weekMode = 'auto';
+        }
+        if (!DAYS.some(d => d.id === String(st.activeDay))) {
+          st.activeDay = 'all';
+        } else {
+          st.activeDay = String(st.activeDay);
+        }
+        if (st.openDefaultOnStart) {
+          st.activeGroup = st.defaultGroup;
+        }
+        return st;
+      } catch {
+        return { ...baseState };
+      }
+    }
+
+    const state = loadState();
+    let pickerVisible = false;
+    let teacherSearch = '';
+    let openedTeacherId = null;
+    let savedFlash = '';
+    const teacherScheduleCache = new Map();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch {}
+    }
+
+    function escapeHtml(value) {
+      return String(value || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function makeGroupIconDataUri(groupLabel) {
+      const label = String(groupLabel || 'ТГП-26-3').slice(0, 10);
+      const numMatch = label.match(/(\d{2})/);
+      const bigNum = numMatch ? numMatch[1] : '26';
+      const fontSize = label.length > 8 ? 50 : 60;
+      const svg =
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">' +
+        '<rect width="512" height="512" rx="112" fill="#0f172a"/>' +
+        '<rect x="36" y="36" width="440" height="440" rx="84" fill="#1e293b" stroke="#38bdf8" stroke-width="14"/>' +
+        '<rect x="36" y="36" width="440" height="118" rx="64" fill="#172554"/>' +
+        `<text x="256" y="114" font-family="system-ui, -apple-system, sans-serif" font-size="${fontSize}" font-weight="800" fill="#38bdf8" text-anchor="middle">${escapeHtml(label)}</text>` +
+        `<text x="256" y="318" font-family="system-ui, -apple-system, sans-serif" font-size="146" font-weight="800" fill="#f1f5f9" text-anchor="middle">${escapeHtml(bigNum)}</text>` +
+        '<rect x="128" y="378" width="256" height="22" rx="11" fill="#34d399"/>' +
+        '</svg>';
+      return 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
+    }
+
+    function updateBranding() {
+      const iconUri = makeGroupIconDataUri(state.activeGroup);
+      document.getElementById('brandIcon').src = iconUri;
+      document.getElementById('appIcon').href = iconUri;
+      document.getElementById('appleTouchIcon').href = iconUri;
+      document.title = `Расписание ${state.activeGroup}`;
+      try {
+        const manifest = {
+          name: `Расписание ${state.activeGroup}`,
+          short_name: state.activeGroup,
+          start_url: './index.html',
+          display: 'standalone',
+          background_color: '#0f172a',
+          theme_color: '#0f172a',
+          icons: [{ src: iconUri, sizes: '512x512', type: 'image/svg+xml' }]
+        };
+        const blob = new Blob([JSON.stringify(manifest)], { type: 'application/manifest+json' });
+        document.getElementById('manifestLink').href = URL.createObjectURL(blob);
+      } catch {}
+    }
+
+    function getIsoWeek(date) {
+      const d = new Date(Date.UTC(date.getFullYear(), date.getMonth(), date.getDate()));
+      const dayNum = d.getUTCDay() || 7;
+      d.setUTCDate(d.getUTCDate() + 4 - dayNum);
+      const yearStart = new Date(Date.UTC(d.getUTCFullYear(), 0, 1));
+      return Math.ceil((((d - yearStart) / 86400000) + 1) / 7);
+    }
+
+    function getActiveWeek() {
+      if (state.weekMode === 'I' || state.weekMode === 'II') return state.weekMode;
+      return getIsoWeek(new Date()) % 2 === 1 ? 'I' : 'II';
+    }
+
+    function pad2(n) {
+      return String(Math.max(0, Math.floor(n))).padStart(2, '0');
+    }
+
+    function formatClock(date) {
+      return `${pad2(date.getHours())}:${pad2(date.getMinutes())}:${pad2(date.getSeconds())}`;
+    }
+
+    function formatCountdown(totalSeconds) {
+      const s = Math.max(0, Math.floor(totalSeconds));
+      const h = Math.floor(s / 3600);
+      const m = Math.floor((s % 3600) / 60);
+      const sec = s % 60;
+      return `${pad2(h)}:${pad2(m)}:${pad2(sec)}`;
+    }
+
+    function parseRangeSeconds(timeStr) {
+      const m = String(timeStr || '').match(/(\d{1,2})[.:](\d{2})\s*[-–]\s*(\d{1,2})[.:](\d{2})/);
+      if (!m) return null;
+      return {
+        start: (Number(m[1]) * 60 + Number(m[2])) * 60,
+        end: (Number(m[3]) * 60 + Number(m[4])) * 60,
+        startLabel: `${pad2(Number(m[1]))}:${m[2]}`
+      };
+    }
+
+    function updateClockAndStatus() {
+      const now = new Date();
+      document.getElementById('liveClock').textContent = formatClock(now);
+
+      const resolvedWeek = getActiveWeek();
+      const weekLabel = resolvedWeek === 'I' ? 'I нечётная неделя' : 'II чётная неделя';
+      const modeSuffix = state.weekMode === 'auto' ? ' (авто)' : ' (вручную)';
+      document.getElementById('weekStatus').textContent = weekLabel + modeSuffix;
+
+      const banner = document.getElementById('statusBanner');
+      const labelEl = document.getElementById('statusLabel');
+      const textEl = document.getElementById('statusText');
+      const timerEl = document.getElementById('statusTimer');
+
+      const groupObj = GROUPS[state.activeGroup];
+      if (!groupObj) {
+        banner.classList.remove('live');
+        labelEl.textContent = 'Нет базы';
+        textEl.textContent = 'Положи файл data.js в ту же папку, что и index.html';
+        timerEl.textContent = '--:--:--';
+        return;
+      }
+
+      const jsDay = now.getDay();
+      const dayKey = String(jsDay === 0 ? 7 : jsDay);
+      const todayLessons = (groupObj[resolvedWeek] && groupObj[resolvedWeek][dayKey]) || [];
+      const nowSec = now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
+
+      if (!todayLessons.length) {
+        banner.classList.remove('live');
+        labelEl.textContent = 'Сегодня';
+        textEl.textContent = `${DAY_NAME[dayKey] || 'Выходной'} — пар нет`;
+        timerEl.textContent = '--:--:--';
+        return;
+      }
+
+      for (const item of todayLessons) {
+        const range = parseRangeSeconds(item.time);
+        if (!range) continue;
+        if (nowSec >= range.start && nowSec < range.end) {
+          banner.classList.add('live');
+          labelEl.textContent = 'Идёт пара · до конца';
+          textEl.textContent = cleanInlineLesson(item.text, resolvedWeek);
+          timerEl.textContent = formatCountdown(range.end - nowSec);
+          return;
+        }
+        if (nowSec < range.start) {
+          banner.classList.remove('live');
+          labelEl.textContent = `Следующая пара в ${range.startLabel}`;
+          textEl.textContent = cleanInlineLesson(item.text, resolvedWeek);
+          timerEl.textContent = formatCountdown(range.start - nowSec);
+          return;
+        }
+      }
+
+      banner.classList.remove('live');
+      labelEl.textContent = 'Статус';
+      textEl.textContent = 'На сегодня пары закончились';
+      timerEl.textContent = '00:00:00';
+    }
+
+    function cleanInlineLesson(rawText, week) {
+      const s = String(rawText || '').trim();
+      const split = s.match(/^(.*?)\s+I\s*-\s*(.+?)\s+II\s*-\s*(.+)$/);
+      if (!split) return s;
+      return `${split[1]} (${week} нед.: ${week === 'I' ? split[2] : split[3]})`;
+    }
+
+    function formatLessonHtml(rawText, week) {
+      const s = String(rawText || '').trim();
+      const split = s.match(/^(.*?)\s+I\s*-\s*(.+?)\s+II\s*-\s*(.+)$/);
+      if (!split) return escapeHtml(s);
+      const picked = week === 'I' ? split[2] : split[3];
+      return `${escapeHtml(split[1])} <span class="badge">${week} нед.: ${escapeHtml(picked)}</span>`;
+    }
+
+    function setGroup(groupName) {
+      if (!GROUPS[groupName]) return;
+      state.activeGroup = groupName;
+      pickerVisible = false;
+      document.getElementById('groupPicker').style.display = 'none';
+      saveState();
+      render();
+    }
+
+    function togglePinned(groupName) {
+      if (state.pinnedGroups.includes(groupName)) {
+        if (state.pinnedGroups.length > 1) {
+          state.pinnedGroups = state.pinnedGroups.filter(g => g !== groupName);
+        }
+      } else {
+        state.pinnedGroups.push(groupName);
+      }
+      saveState();
+      render();
+    }
+
+    function getTeacherLessons(tid) {
+      if (teacherScheduleCache.has(tid)) return teacherScheduleCache.get(tid);
+      const list = [];
+      for (const g of GROUP_NAMES) {
+        const gObj = GROUPS[g];
+        if (!gObj) continue;
+        for (const w of ['I', 'II']) {
+          const wObj = gObj[w] || {};
+          for (const d of Object.keys(wObj).sort((a, b) => Number(a) - Number(b))) {
+            for (const item of wObj[d]) {
+              if (Array.isArray(item.teacherIds) && item.teacherIds.includes(tid)) {
+                list.push({
+                  group: g,
+                  week: w,
+                  day: DAY_NAME[d] || d,
+                  time: item.time,
+                  rooms: Array.isArray(item.rooms) ? Array.from(new Set(item.rooms)) : []
+                });
+              }
+            }
+          }
+        }
+      }
+      teacherScheduleCache.set(tid, list);
+      return list;
+    }
+
+    function renderGroupPicker() {
+      const q = document.getElementById('groupSearch').value.trim().toLowerCase();
+      const matched = GROUP_NAMES.filter(g => g.toLowerCase().includes(q));
+      const box = document.getElementById('groupResults');
+      box.innerHTML = matched.length
+        ? matched.map(g => `<button class="${state.activeGroup === g ? 'active' : ''}" data-pick="${escapeHtml(g)}">${escapeHtml(g)}</button>`).join('')
+        : '<span class="muted">Ничего не найдено</span>';
+    }
+
+    function render() {
+      updateBranding();
+      document.getElementById('groupTitle').textContent = `Группа ${state.activeGroup}`;
+      document.getElementById('profileChip').textContent = state.profileName
+        ? `Профиль: ${state.profileName}`
+        : `База: ${GROUP_NAMES.length} групп · ${Object.keys(TEACHERS).length} преп.`;
+
+      const shownTabs = state.pinnedGroups.includes(state.activeGroup)
+        ? state.pinnedGroups
+        : [...state.pinnedGroups, state.activeGroup];
+
+      document.getElementById('pinnedTabs').innerHTML =
+        shownTabs.map(g => `<button class="${state.activeGroup === g ? 'active' : ''}" data-group="${escapeHtml(g)}">${escapeHtml(g)}</button>`).join('') +
+        `<button id="allGroupsBtn">+ Все группы (${GROUP_NAMES.length})</button>`;
+
+      document.getElementById('allGroupsBtn').onclick = () => {
+        pickerVisible = !pickerVisible;
+        document.getElementById('groupPicker').style.display = pickerVisible ? 'block' : 'none';
+        if (pickerVisible) {
+          renderGroupPicker();
+          document.getElementById('groupSearch').focus();
+        }
+      };
+
+      document.querySelectorAll('#mainTabs button').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.section === state.activeSection);
+      });
+
+      const isSchedule = state.activeSection === 'schedule';
+      document.getElementById('scheduleControls').style.display = isSchedule ? 'flex' : 'none';
+      document.getElementById('dayButtons').style.display = isSchedule ? 'flex' : 'none';
+
+      document.querySelectorAll('#weekButtons button').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.week === state.weekMode);
+      });
+
+      document.getElementById('dayButtons').innerHTML = DAYS.map(d =>
+        `<button class="${state.activeDay === d.id ? 'active' : ''}" data-day="${d.id}">${d.short}</button>`
+      ).join('');
+
+      const content = document.getElementById('content');
+      const resolvedWeek = getActiveWeek();
+
+      if (!GROUP_NAMES.length) {
+        content.innerHTML =
+          '<div class="card empty-state">' +
+          '<strong>Не найден файл <code>data.js</code></strong>' +
+          '<p class="muted" style="margin:8px 0 0;">Положи этот <code>index.html</code> в папку <code>raspisanie</code> рядом с ранее созданным <code>data.js</code> (79 групп и 124 преподавателя) и открой страницу заново.</p>' +
+          '</div>';
+        updateClockAndStatus();
+        return;
+      }
+
+      if (state.activeSection === 'schedule') {
+        const weekData = (GROUPS[state.activeGroup] && GROUPS[state.activeGroup][resolvedWeek]) || {};
+        const availableDays = Object.keys(weekData).sort((a, b) => Number(a) - Number(b));
+        const selectedDays = state.activeDay === 'all'
+          ? availableDays
+          : availableDays.filter(d => d === state.activeDay);
+
+        const now = new Date();
+        const todayKey = String(now.getDay() === 0 ? 7 : now.getDay());
+        const nowSec = now.getHours() * 3600 + now.getMinutes() * 60 + now.getSeconds();
+
+        if (!selectedDays.length) {
+          content.innerHTML = '<div class="card muted">На выбранный день и неделю пары не найдены.</div>';
+        } else {
+          content.innerHTML = selectedDays.map(d => {
+            const isToday = d === todayKey;
+            const cards = (weekData[d] || []).map(item => {
+              const range = parseRangeSeconds(item.time);
+              const isNow = isToday && range && nowSec >= range.start && nowSec < range.end;
+              const rooms = Array.isArray(item.rooms) ? Array.from(new Set(item.rooms)) : [];
+              const badges = [
+                isNow ? '<span class="badge live">Идёт сейчас</span>' : '',
+                rooms.length ? `<span class="badge">${escapeHtml(rooms.join(', '))}</span>` : ''
+              ].filter(Boolean).join('');
+              return (
+                `<article class="card lesson-card ${isNow ? 'now' : ''}">` +
+                `<div class="lesson-head"><span class="lesson-time">${escapeHtml(item.time)}</span><div class="badges">${badges}</div></div>` +
+                `<div>${formatLessonHtml(item.text, resolvedWeek)}</div>` +
+                '</article>'
+              );
+            }).join('');
+            return (
+              `<div class="day-head"><span>${DAY_NAME[d] || 'День ' + d}</span>${isToday ? '<span class="badge live">Сегодня</span>' : ''}</div>` +
+              cards
+            );
+          }).join('');
+        }
+      }
+
+      if (state.activeSection === 'teachers') {
+        const query = teacherSearch.trim().toLowerCase();
+        const filtered = Object.entries(TEACHERS)
+          .sort((a, b) => a[1].name.localeCompare(b[1].name, 'ru'))
+          .filter(([, t]) => `${t.name} ${t.role || ''} ${t.dept || ''} ${t.email || ''}`.toLowerCase().includes(query));
+
+        content.innerHTML =
+          `<div class="card"><input type="search" id="teacherSearchInput" value="${escapeHtml(teacherSearch)}" placeholder="Поиск по фамилии, должности или кафедре"></div>` +
+          (filtered.length
+            ? filtered.map(([tid, t]) => {
+                const isOpen = openedTeacherId === tid;
+                const lessons = isOpen ? getTeacherLessons(tid) : [];
+                return (
+                  `<article class="card teacher-item" data-tid="${escapeHtml(tid)}">` +
+                  `<div><strong>${escapeHtml(t.name)}</strong></div>` +
+                  `<div class="muted">${escapeHtml([t.role, t.dept, t.email].filter(Boolean).join(' · '))}</div>` +
+                  `<div class="muted" style="margin-top:6px;">${isOpen ? 'Скрыть расписание' : 'Нажми, чтобы показать пары по группам'}</div>` +
+                  (isOpen
+                    ? '<div class="teacher-details">' +
+                      (lessons.length
+                        ? lessons.map(r =>
+                            `<div class="teacher-row"><strong>${escapeHtml(r.group)}</strong> · ${r.week} нед. · ${escapeHtml(r.day)}, ${escapeHtml(r.time)}${r.rooms.length ? ' · ' + escapeHtml(r.rooms.join(', ')) : ''}</div>`
+                          ).join('')
+                        : '<div class="muted">Прямых привязок в ячейках не найдено.</div>') +
+                      '</div>'
+                    : '') +
+                  '</article>'
+                );
+              }).join('')
+            : '<div class="card muted">Преподаватели по запросу не найдены.</div>');
+
+        const input = document.getElementById('teacherSearchInput');
+        input.oninput = (e) => {
+          teacherSearch = e.target.value;
+          render();
+          const next = document.getElementById('teacherSearchInput');
+          next.focus();
+          next.setSelectionRange(teacherSearch.length, teacherSearch.length);
+        };
+        content.querySelectorAll('.teacher-item').forEach(el => {
+          el.onclick = () => {
+            const tid = el.dataset.tid;
+            openedTeacherId = openedTeacherId === tid ? null : tid;
+            render();
+          };
+        });
+      }
+
+      if (state.activeSection === 'profile') {
+        const pinnedNow = state.pinnedGroups.includes(state.activeGroup);
+        content.innerHTML =
+          '<section class="card">' +
+          '<div class="field">' +
+          '<label for="profileNameInput">Имя в профиле (необязательно)</label>' +
+          `<input type="text" id="profileNameInput" value="${escapeHtml(state.profileName)}" placeholder="Например, Дмитрий">` +
+          '</div>' +
+          '<div class="field">' +
+          '<label for="defaultGroupSelect">Основная группа по умолчанию</label>' +
+          '<select id="defaultGroupSelect">' +
+          GROUP_NAMES.map(g => `<option value="${escapeHtml(g)}" ${state.defaultGroup === g ? 'selected' : ''}>${escapeHtml(g)}</option>`).join('') +
+          '</select>' +
+          '</div>' +
+          '<label class="check-line">' +
+          `<input type="checkbox" id="openDefaultCheck" ${state.openDefaultOnStart ? 'checked' : ''}>` +
+          '<span>При запуске всегда открывать основную группу (если выключено — запоминается последняя выбранная)</span>' +
+          '</label>' +
+          '<div class="row">' +
+          '<button class="primary" id="saveProfileBtn">Сохранить профиль</button>' +
+          `<button id="pinGroupBtn">${pinnedNow ? `Убрать ${escapeHtml(state.activeGroup)} из вкладок` : `Закрепить ${escapeHtml(state.activeGroup)} во вкладках`}</button>` +
+          '<button id="resetProfileBtn">Сбросить</button>' +
+          (savedFlash ? `<span class="notice">${escapeHtml(savedFlash)}</span>` : '') +
+          '</div>' +
+          '<div class="muted" style="margin-top:8px;">' +
+          `Закреплённые вкладки: ${escapeHtml(state.pinnedGroups.join(', '))}. Последняя открытая вкладка и выбранная группа сохраняются автоматически в памяти браузера.` +
+          '</div>' +
+          '</section>';
+
+        document.getElementById('saveProfileBtn').onclick = () => {
+          state.profileName = document.getElementById('profileNameInput').value.trim();
+          state.defaultGroup = document.getElementById('defaultGroupSelect').value;
+          state.openDefaultOnStart = document.getElementById('openDefaultCheck').checked;
+          if (!state.pinnedGroups.includes(state.defaultGroup)) {
+            state.pinnedGroups.unshift(state.defaultGroup);
+          }
+          state.activeGroup = state.defaultGroup;
+          savedFlash = 'Сохранено';
+          saveState();
+          render();
+          setTimeout(() => {
+            savedFlash = '';
+            if (state.activeSection === 'profile') render();
+          }, 1800);
+        };
+        document.getElementById('pinGroupBtn').onclick = () => togglePinned(state.activeGroup);
+        document.getElementById('resetProfileBtn').onclick = () => {
+          try { localStorage.removeItem(STORAGE_KEY); } catch {}
+          Object.assign(state, { ...baseState, pinnedGroups: [...baseState.pinnedGroups] });
+          savedFlash = 'Сброшено';
+          render();
+        };
+      }
+
+      updateClockAndStatus();
+    }
+
+    document.getElementById('pinnedTabs').onclick = (e) => {
+      const g = e.target.dataset.group;
+      if (g) setGroup(g);
+    };
+    document.getElementById('groupResults').onclick = (e) => {
+      const g = e.target.dataset.pick;
+      if (g) setGroup(g);
+    };
+    document.getElementById('groupSearch').oninput = renderGroupPicker;
+    document.getElementById('mainTabs').onclick = (e) => {
+      const section = e.target.dataset.section;
+      if (!section) return;
+      state.activeSection = section;
+      saveState();
+      render();
+    };
+    document.getElementById('weekButtons').onclick = (e) => {
+      const week = e.target.dataset.week;
+      if (!week) return;
+      state.weekMode = week;
+      saveState();
+      render();
+    };
+    document.getElementById('dayButtons').onclick = (e) => {
+      const day = e.target.dataset.day;
+      if (!day) return;
+      state.activeDay = day;
+      saveState();
+      render();
+    };
+
+    render();
+    setInterval(updateClockAndStatus, 1000);
+  </script>
+</body>
+</html>
